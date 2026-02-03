@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM vs BOM - JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>DOM vs BOM en JavaScript</h1>
+
+    <p class="descripcion">
+        Esta actividad tiene como objetivo comprender y analizar las diferencias
+        fundamentales entre el DOM (Document Object Model) y el BOM (Browser Object Model)
+        en JavaScript. Ambos modelos permiten la interacción con páginas web, pero cumplen
+        funciones distintas dentro del desarrollo frontend.
+    </p>
+
+    <p class="descripcion">
+        A través de este ejercicio se busca reforzar el uso de JavaScript para la
+        manipulación dinámica del contenido HTML, así como el control del entorno
+        del navegador, aplicando conceptos teóricos mediante ejemplos prácticos.
+    </p>
+
+    <button id="btnMostrar">Mostrar Lista</button>
+
+    <section>
+        <h2>Cuadro Comparativo: DOM vs BOM</h2>
+
+        <p>
+            En el siguiente cuadro comparativo se presentan las principales
+            características del DOM y del BOM, destacando su definición,
+            propósito, estructura, objetos principales y ejemplos de uso.
+            Esta comparación permite identificar claramente cuándo utilizar
+            cada uno dentro del desarrollo de aplicaciones web.
+        </p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Característica</th>
+                    <th>DOM (Document Object Model)</th>
+                    <th>BOM (Browser Object Model)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Definición</td>
+                    <td>
+                        Modelo de Objetos del Documento que representa la estructura
+                        del HTML o XML como un árbol jerárquico manipulable mediante
+                        JavaScript.
+                    </td>
+                    <td>
+                        Modelo de Objetos del Navegador que permite interactuar con
+                        las funciones y propiedades propias del navegador web.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Enfoque</td>
+                    <td>
+                        Se enfoca en el contenido, estructura y presentación
+                        de la página web.
+                    </td>
+                    <td>
+                        Se enfoca en el navegador, incluyendo la ventana,
+                        la pantalla, el historial y la URL.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Objeto raíz</td>
+                    <td>
+                        <code>document</code>, el cual forma parte del objeto
+                        <code>window</code>.
+                    </td>
+                    <td>
+                        <code>window</code>, que representa la ventana del navegador.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Estructura</td>
+                    <td>
+                        Árbol jerárquico de nodos compuesto por elementos,
+                        atributos y nodos de texto.
+                    </td>
+                    <td>
+                        Conjunto de objetos funcionales que permiten controlar
+                        el comportamiento del navegador.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Estándar</td>
+                    <td>
+                        Totalmente estandarizado por el W3C, lo que garantiza
+                        compatibilidad entre navegadores.
+                    </td>
+                    <td>
+                        No cuenta con un estándar unificado, ya que su implementación
+                        puede variar entre navegadores.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Propósito</td>
+                    <td>
+                        Permite modificar dinámicamente el contenido HTML
+                        y los estilos CSS de una página web.
+                    </td>
+                    <td>
+                        Permite controlar el entorno del navegador, como
+                        redireccionar páginas o mostrar alertas.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Objetos principales</td>
+                    <td>
+                        <code>document</code>, <code>element</code>, <code>node</code>
+                    </td>
+                    <td>
+                        <code>window</code>, <code>location</code>,
+                        <code>history</code>, <code>navigator</code>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Ejemplos de uso</td>
+                    <td>
+                        <code>document.getElementById()</code><br>
+                        <code>document.createElement()</code>
+                    </td>
+                    <td>
+                        <code>window.alert()</code><br>
+                        <code>location.href</code>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Relación</td>
+                    <td>
+                        El DOM forma parte del BOM, ya que se accede a él
+                        mediante <code>window.document</code>.
+                    </td>
+                    <td>
+                        El BOM es la jerarquía superior que contiene al DOM.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Lista de Ciudades</h2>
+
+        <p>
+            En esta sección se muestra una lista de ciudades generada de forma
+            dinámica utilizando JavaScript. Al presionar el botón “Mostrar Lista”,
+            el script crea los elementos HTML necesarios y los inserta en el DOM
+            mediante el uso de <code>createElement()</code> y <code>appendChild()</code>.
+        </p>
+
+        <ul id="listaCiudades"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
